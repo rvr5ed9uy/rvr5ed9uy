@@ -1,4 +1,3 @@
-## Hi there 👋, I'm Yug
 
 <!--
 **rvr5ed9uy/rvr5ed9uy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -49,6 +48,3 @@ Here are some ideas to get you started:
 #### **Currently Exploring**  
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)	![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)	![Cybersecurity](https://img.shields.io/badge/Cybersecurity-6A0DAD?style=flat-square)
-
-
->>>>>>> a1aac20 (Add profile README and banner)
